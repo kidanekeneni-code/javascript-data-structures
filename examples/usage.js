@@ -1,0 +1,43 @@
+import { Stack, Queue, LinkedList } from '../src/index.js';
+
+console.log('--- Stack ---');
+const stack = new Stack();
+stack.push(10);
+stack.push(20);
+stack.push(30);
+console.log('peek:', stack.peek());
+console.log('pop:', stack.pop());
+console.log('size:', stack.size());
+console.log('isEmpty:', stack.isEmpty());
+stack.clear();
+console.log('size after clear:', stack.size());
+
+console.log('--- Queue ---');
+const queue = new Queue();
+queue.enqueue('A');
+queue.enqueue('B');
+queue.enqueue('C');
+console.log('front:', queue.front());
+console.log('rear:', queue.rear());
+console.log('dequeue:', queue.dequeue());
+console.log('size:', queue.size());
+console.log('isEmpty:', queue.isEmpty());
+queue.clear();
+console.log('size after clear:', queue.size());
+
+console.log('--- Linked List ---');
+const list = new LinkedList();
+list.append(10);
+list.append(20);
+list.prepend(5);
+list.insertAt(2, 15);
+console.log('list:', list.toArray());
+console.log('get(2):', list.get(2));
+console.log('find(20):', list.find(20));
+console.log('remove(10):', list.remove(10));
+console.log('removeAt(0):', list.removeAt(0));
+console.log('list now:', list.toArray());
+console.log('size:', list.size());
+console.log('isEmpty:', list.isEmpty());
+list.clear();
+console.log('size after clear:', list.size());
