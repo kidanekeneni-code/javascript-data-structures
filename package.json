@@ -1,0 +1,15 @@
+{
+  "name": "keneni-data-structures",
+  "version": "1.0.0",
+  "description": "A reusable JavaScript library with Stack, Queue, and Linked List data structures.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "scripts": {
+    "start": "node examples/usage.js",
+    "example": "node examples/usage.js"
+  },
+  "keywords": ["data-structures", "stack", "queue", "linked-list"],
+  "author": "Keneni Kidane",
+  "license": "MIT"
+}
