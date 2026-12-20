@@ -14,10 +14,8 @@ with ES modules, so it can be imported into any Node.js project.
 
 ## Installation
 
-Install from GitHub:
-
 ```bash
-npm install github:kidanekeneni-code/javascript-data-structures
+npm install keneni-data-structures
 ```
 
 Or clone the repository and run the example:
