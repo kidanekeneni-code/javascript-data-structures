@@ -108,3 +108,13 @@ docs/architecture.md
 ## License
 
 MIT License. See the LICENSE file.
+
+## New in 1.1.0
+`PriorityQueue` (min-heap, urgent first) and `BinarySearchTree` (sorted in-order walk), iterable Stack/Queue, full test suite (`npm test`) and CI on every push.
+
+| Structure | Add | Remove | Search |
+|---|---|---|---|
+| Stack / Queue | O(1) | O(1)* | O(n) |
+| LinkedList | O(1) prepend | O(n) | O(n) |
+| PriorityQueue | O(log n) | O(log n) | O(1) peek |
+| BinarySearchTree | O(log n) avg | O(log n) avg | O(log n) avg |

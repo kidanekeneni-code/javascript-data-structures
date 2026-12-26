@@ -1,15 +1,23 @@
 {
   "name": "keneni-data-structures",
-  "version": "1.0.0",
-  "description": "A reusable JavaScript library with Stack, Queue, and Linked List data structures.",
+  "version": "1.1.0",
+  "description": "Stack, Queue, Linked List, Priority Queue and Binary Search Tree for JavaScript, with tests.",
   "type": "module",
   "main": "src/index.js",
   "exports": "./src/index.js",
   "scripts": {
     "start": "node examples/usage.js",
-    "example": "node examples/usage.js"
+    "example": "node examples/usage.js",
+    "test": "node --test"
   },
-  "keywords": ["data-structures", "stack", "queue", "linked-list"],
+  "keywords": [
+    "data-structures",
+    "stack",
+    "queue",
+    "linked-list",
+    "priority-queue",
+    "binary-search-tree"
+  ],
   "author": "Keneni Kidane",
   "license": "MIT"
 }

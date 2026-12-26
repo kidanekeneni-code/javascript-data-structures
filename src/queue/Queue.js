@@ -39,4 +39,6 @@ export class Queue {
   clear() {
     this.items.length = 0;
   }
+  toArray(){return [...this.items];}
+  [Symbol.iterator](){return this.items[Symbol.iterator]();}
 }
